@@ -1,14 +1,16 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amazon Sem Segredos | Levi Guimarães - Transforme a Amazon Europa em um Canal Real de Vendas</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+        rel="stylesheet">
     <style>
-
         /* Aesthetic: Editorial Luxury / Executive Brutalism
            DFII Score: 13
            Design System:
@@ -42,7 +44,11 @@
         }
 
         /* Typography */
-        h1, h2, h3, h4, .stat {
+        h1,
+        h2,
+        h3,
+        h4,
+        .stat {
             font-family: 'Outfit', sans-serif;
             font-weight: 800;
             letter-spacing: -0.02em;
@@ -54,7 +60,14 @@
         }
 
         /* Essential Layout */
-        .container, .hero-content, .story-container, .differentiation-container, .products-grid, .mentor-container, .faq-container, .testimonials-grid {
+        .container,
+        .hero-content,
+        .story-container,
+        .differentiation-container,
+        .products-grid,
+        .mentor-container,
+        .faq-container,
+        .testimonials-grid {
             width: 100%;
             max-width: 1240px;
             margin: 0 auto;
@@ -65,16 +78,24 @@
             padding: 100px 0;
             position: relative;
         }
-        
+
         @media (min-width: 1024px) {
-            section { padding: 140px 0; }
+            section {
+                padding: 140px 0;
+            }
         }
 
         /* Modernize Image Classes */
-        img { display: block; max-width: 100%; }
+        img {
+            display: block;
+            max-width: 100%;
+        }
 
         /* Buttons & CTAs */
-        .cta-primary, .cta-button, .btn-differentiation, .product-cta {
+        .cta-primary,
+        .cta-button,
+        .btn-differentiation,
+        .product-cta {
             display: inline-flex;
             align-items: center;
             justify-content: center;
@@ -94,10 +115,16 @@
             overflow: hidden;
         }
 
-        .cta-primary::before, .cta-button::before, .btn-differentiation::before, .product-cta::before {
+        .cta-primary::before,
+        .cta-button::before,
+        .btn-differentiation::before,
+        .product-cta::before {
             content: '';
             position: absolute;
-            top: 0; left: 0; width: 100%; height: 100%;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
             background: var(--rojo-dark);
             transform: scaleX(0);
             transform-origin: right;
@@ -105,12 +132,18 @@
             z-index: 0;
         }
 
-        .cta-primary:hover::before, .cta-button:hover::before, .btn-differentiation:hover::before, .product-cta:hover::before {
+        .cta-primary:hover::before,
+        .cta-button:hover::before,
+        .btn-differentiation:hover::before,
+        .product-cta:hover::before {
             transform: scaleX(1);
             transform-origin: left;
         }
 
-        .cta-primary span, .cta-button span, .btn-differentiation span, .product-cta span {
+        .cta-primary span,
+        .cta-button span,
+        .btn-differentiation span,
+        .product-cta span {
             position: relative;
             z-index: 1;
         }
@@ -122,7 +155,7 @@
             min-height: 90vh;
             display: flex;
             align-items: center;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .hero-content {
@@ -133,7 +166,10 @@
         }
 
         @media (min-width: 1024px) {
-            .hero-content { grid-template-columns: 1.1fr 0.9fr; gap: 80px; }
+            .hero-content {
+                grid-template-columns: 1.1fr 0.9fr;
+                gap: 80px;
+            }
         }
 
         .hero-text h1 {
@@ -143,14 +179,16 @@
             opacity: 0;
             transform: translateY(20px);
         }
-        
+
         @media (min-width: 768px) {
-            .hero-text h1 { font-size: 4.5rem; }
+            .hero-text h1 {
+                font-size: 4.5rem;
+            }
         }
 
         .hero-subtitle {
             font-size: 1.25rem;
-            color: rgba(255,255,255,0.7);
+            color: rgba(255, 255, 255, 0.7);
             margin-bottom: 48px;
             font-weight: 400;
             max-width: 540px;
@@ -172,7 +210,10 @@
         .hero-image::after {
             content: '';
             position: absolute;
-            top: 20px; left: -20px; width: 100%; height: 100%;
+            top: 20px;
+            left: -20px;
+            width: 100%;
+            height: 100%;
             background: var(--chocolate);
             z-index: -1;
             border: 1px solid var(--rojo);
@@ -202,9 +243,11 @@
             font-size: 2.5rem;
             margin-bottom: 32px;
         }
-        
+
         @media (min-width: 768px) {
-            .story-intro h2 { font-size: 3.5rem; }
+            .story-intro h2 {
+                font-size: 3.5rem;
+            }
         }
 
         .story-intro .lead {
@@ -220,17 +263,24 @@
         }
 
         @media (min-width: 1024px) {
-            .story-content { grid-template-columns: 0.8fr 1.2fr; gap: 100px; align-items: stretch; }
+            .story-content {
+                grid-template-columns: 0.8fr 1.2fr;
+                gap: 100px;
+                align-items: stretch;
+            }
         }
 
         .story-image {
             position: relative;
         }
-        
+
         .story-image::after {
             content: '';
             position: absolute;
-            top: -10px; right: -10px; width: 100%; height: 100%;
+            top: -10px;
+            right: -10px;
+            width: 100%;
+            height: 100%;
             border: 1px solid var(--black);
             z-index: -1;
         }
@@ -284,6 +334,7 @@
 
         .testimonials-header {
             margin-bottom: 80px;
+            text-align: center;
         }
 
         .testimonials-header h2 {
@@ -298,17 +349,21 @@
         }
 
         @media (min-width: 768px) {
-            .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+            .testimonials-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
-        
+
         @media (min-width: 1024px) {
-            .testimonials-grid { grid-template-columns: repeat(3, 1fr); }
+            .testimonials-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
         }
 
         .testimonial-card {
             background: var(--white);
             padding: 48px 40px;
-            border: 1px solid rgba(113,104,104, 0.2);
+            border: 1px solid rgba(113, 104, 104, 0.2);
             transition: all 0.3s ease;
             position: relative;
         }
@@ -316,7 +371,7 @@
         .testimonial-card:hover {
             border-color: var(--black);
             transform: translateY(-8px);
-            box-shadow: 12px 12px 0px rgba(4,0,0,0.05);
+            box-shadow: 12px 12px 0px rgba(4, 0, 0, 0.05);
         }
 
         .testimonial-header {
@@ -372,7 +427,7 @@
             font-size: 0.875rem;
             color: var(--black);
             padding-top: 24px;
-            border-top: 1px solid rgba(113,104,104,0.2);
+            border-top: 1px solid rgba(113, 104, 104, 0.2);
         }
 
         /* DIFFERENTIATION SECTION */
@@ -390,12 +445,13 @@
             font-size: 3rem;
             margin-bottom: 24px;
             max-width: 800px;
-            margin-left: auto; margin-right: auto;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         .differentiation-header .lead {
             font-size: 1.25rem;
-            color: rgba(255,255,255,0.7);
+            color: rgba(255, 255, 255, 0.7);
         }
 
         .comparison-grid {
@@ -407,12 +463,14 @@
         }
 
         @media (min-width: 768px) {
-            .comparison-grid { grid-template-columns: 1fr 1fr; }
+            .comparison-grid {
+                grid-template-columns: 1fr 1fr;
+            }
         }
 
         .comparison-column {
             padding: 48px;
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
             background: #0a0a0a;
             position: relative;
         }
@@ -421,11 +479,14 @@
             background: var(--chocolate);
             border-color: var(--rojo);
         }
-        
+
         .comparison-column.amzss::before {
             content: '';
             position: absolute;
-            top: -1px; left: -1px; right: -1px; height: 4px;
+            top: -1px;
+            left: -1px;
+            right: -1px;
+            height: 4px;
             background: var(--rojo);
         }
 
@@ -460,9 +521,9 @@
             gap: 16px;
             margin-bottom: 24px;
             padding-bottom: 24px;
-            border-bottom: 1px solid rgba(255,255,255,0.05);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
         }
-        
+
         .comparison-list li:last-child {
             border-bottom: none;
             margin-bottom: 0;
@@ -475,7 +536,7 @@
 
         .item-text {
             font-size: 1rem;
-            color: rgba(255,255,255,0.8);
+            color: rgba(255, 255, 255, 0.8);
         }
 
         .differentiation-cta {
@@ -483,7 +544,7 @@
             max-width: 600px;
             margin: 0 auto;
             padding: 60px 40px;
-            border: 1px solid rgba(255,255,255,0.1);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         .differentiation-cta p {
@@ -508,14 +569,16 @@
             font-size: 3rem;
             margin-bottom: 24px;
             max-width: 800px;
-            margin-left: auto; margin-right: auto;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         .products-header p {
             font-size: 1.25rem;
             color: var(--dim-gray);
             max-width: 600px;
-            margin-left: auto; margin-right: auto;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         .products-grid {
@@ -526,20 +589,22 @@
         }
 
         @media (min-width: 768px) {
-            .products-grid { grid-template-columns: repeat(2, 1fr); }
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
         }
 
         .product-card {
             background: var(--white);
             padding: 60px 48px;
-            border: 1px solid rgba(113,104,104,0.2);
+            border: 1px solid rgba(113, 104, 104, 0.2);
             display: flex;
             flex-direction: column;
             transition: all 0.3s ease;
         }
 
         .product-card:hover {
-            box-shadow: 16px 16px 0px rgba(4,0,0,1);
+            box-shadow: 16px 16px 0px rgba(4, 0, 0, 1);
             transform: translate(-4px, -4px);
             border-color: var(--black);
         }
@@ -563,9 +628,9 @@
             letter-spacing: 0.1em;
             margin-bottom: 16px;
         }
-        
+
         .product-card.featured .product-tier {
-            color: rgba(255,255,255,0.6);
+            color: rgba(255, 255, 255, 0.6);
         }
 
         .product-name {
@@ -573,7 +638,7 @@
             margin-bottom: 20px;
             color: var(--black);
         }
-        
+
         .product-card.featured .product-name {
             color: var(--white);
         }
@@ -583,9 +648,9 @@
             color: #555;
             margin-bottom: 40px;
         }
-        
+
         .product-card.featured .product-description {
-            color: rgba(255,255,255,0.7);
+            color: rgba(255, 255, 255, 0.7);
         }
 
         .product-features {
@@ -601,16 +666,18 @@
             font-size: 0.95rem;
             color: var(--black);
         }
-        
+
         .product-card.featured .product-features li {
-            color: rgba(255,255,255,0.9);
+            color: rgba(255, 255, 255, 0.9);
         }
 
         .product-features li::before {
             content: '';
             position: absolute;
-            left: 0; top: 10px;
-            width: 12px; height: 1px;
+            left: 0;
+            top: 10px;
+            width: 12px;
+            height: 1px;
             background: var(--rojo);
         }
 
@@ -620,11 +687,11 @@
             color: var(--black);
             border-color: var(--black);
         }
-        
+
         .product-cta::before {
             background: var(--black);
         }
-        
+
         .product-cta:hover {
             color: var(--white);
         }
@@ -638,7 +705,7 @@
         .product-card.featured .product-cta::before {
             background: var(--white);
         }
-        
+
         .product-card.featured .product-cta:hover {
             color: var(--rojo);
         }
@@ -646,20 +713,20 @@
         .product-for {
             margin-top: 32px;
             padding-top: 24px;
-            border-top: 1px solid rgba(113,104,104,0.2);
+            border-top: 1px solid rgba(113, 104, 104, 0.2);
             font-size: 0.875rem;
             color: var(--dim-gray);
         }
-        
+
         .product-card.featured .product-for {
-            border-top-color: rgba(255,255,255,0.1);
-            color: rgba(255,255,255,0.6);
+            border-top-color: rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
         }
 
         .product-for strong {
             color: var(--black);
         }
-        
+
         .product-card.featured .product-for strong {
             color: var(--white);
         }
@@ -669,12 +736,12 @@
             background: var(--white);
             border-bottom: 1px solid var(--dim-gray);
         }
-        
+
         .mentor-header {
             margin-bottom: 80px;
             max-width: 800px;
         }
-        
+
         .mentor-header h2 {
             font-size: 3rem;
         }
@@ -687,7 +754,10 @@
         }
 
         @media (min-width: 1024px) {
-            .mentor-content { grid-template-columns: 0.9fr 1.1fr; gap: 80px; }
+            .mentor-content {
+                grid-template-columns: 0.9fr 1.1fr;
+                gap: 80px;
+            }
         }
 
         .mentor-image {
@@ -697,8 +767,10 @@
         .mentor-image::after {
             content: '';
             position: absolute;
-            bottom: -20px; right: -20px;
-            width: 100%; height: 100%;
+            bottom: -20px;
+            right: -20px;
+            width: 100%;
+            height: 100%;
             border: 1px solid var(--black);
             z-index: -1;
         }
@@ -713,13 +785,17 @@
 
         .mentor-badge {
             position: absolute;
-            bottom: -30px; left: -30px;
+            bottom: -30px;
+            left: -30px;
             background: var(--rojo);
             color: var(--white);
             padding: 32px;
             text-align: center;
-            width: 160px; height: 160px;
-            display: flex; flex-direction: column; justify-content: center;
+            width: 160px;
+            height: 160px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
         }
 
         .mentor-badge .stat {
@@ -776,6 +852,7 @@
 
         .faq-header {
             margin-bottom: 80px;
+            text-align: center;
         }
 
         .faq-header h2 {
@@ -784,16 +861,16 @@
 
         .faq-container {
             max-width: 800px;
-            margin: 0;
+            margin: 0 auto;
             padding: 0;
         }
 
         .faq-item {
-            border-bottom: 1px solid rgba(113,104,104,0.2);
+            border-bottom: 1px solid rgba(113, 104, 104, 0.2);
         }
 
         .faq-item:first-child {
-            border-top: 1px solid rgba(113,104,104,0.2);
+            border-top: 1px solid rgba(113, 104, 104, 0.2);
         }
 
         .faq-question {
@@ -851,19 +928,23 @@
             font-size: 3rem;
             margin-bottom: 32px;
             max-width: 800px;
-            margin-left: auto; margin-right: auto;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         @media (min-width: 768px) {
-            .final-cta h2 { font-size: 4rem; }
+            .final-cta h2 {
+                font-size: 4rem;
+            }
         }
 
         .final-cta p {
             font-size: 1.25rem;
-            color: rgba(255,255,255,0.7);
+            color: rgba(255, 255, 255, 0.7);
             margin-bottom: 64px;
             max-width: 600px;
-            margin-left: auto; margin-right: auto;
+            margin-left: auto;
+            margin-right: auto;
         }
 
         /* FOOTER */
@@ -883,7 +964,7 @@
         }
 
         .footer-links a {
-            color: rgba(255,255,255,0.7);
+            color: rgba(255, 255, 255, 0.7);
             text-decoration: none;
             font-family: 'Outfit', sans-serif;
             font-size: 0.875rem;
@@ -898,21 +979,34 @@
 
         .footer p {
             font-size: 0.875rem;
-            color: rgba(255,255,255,0.4);
+            color: rgba(255, 255, 255, 0.4);
         }
 
         /* ANIMATIONS */
         @keyframes slideUp {
-            from { opacity: 0; transform: translateY(40px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
 
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
     </style>
 </head>
+
 <body>
     <!-- HERO SECTION -->
     <section class="hero">
@@ -922,7 +1016,8 @@
                     Use a <span class="highlight">Amazon Europa</span> para escalar o faturamento da sua empresa
                 </h1>
                 <p class="hero-subtitle">
-                    Um método direto ao ponto para empresários que querem transformar a Amazon em um canal previsível de vendas, sem tentativa e erro.
+                    Um método direto ao ponto para empresários que querem transformar a Amazon em um canal previsível de
+                    vendas, sem tentativa e erro.
                 </p>
                 <a href="#produtos" class="cta-primary">
                     Quero Escalar na Amazon Europa
@@ -930,7 +1025,8 @@
                 </a>
             </div>
             <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600&h=700&fit=crop" alt="Levi Guimarães">
+                <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?w=600&h=700&fit=crop"
+                    alt="Levi Guimarães">
             </div>
         </div>
     </section>
@@ -944,32 +1040,41 @@
                     <span class="highlight">É um sistema de execução.</span>
                 </h2>
                 <p class="lead">
-                    Se você está na Amazon e não cresce, o problema não é o marketplace. É a falta de método estruturado.
+                    Se você está na Amazon e não cresce, o problema não é o marketplace. É a falta de método
+                    estruturado.
                 </p>
             </div>
 
             <div class="story-content">
                 <div class="story-image">
-                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=700&fit=crop" alt="Sistema Amazon Sem Segredos">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=700&fit=crop"
+                        alt="Sistema Amazon Sem Segredos">
                 </div>
 
                 <div class="story-text">
                     <p>
-                        <strong>Amazon Sem Segredos</strong> é um ecossistema completo de formação, mentoria e consultoria de implementação focado em vendas na Amazon Europa.
+                        <strong>Amazon Sem Segredos</strong> é um ecossistema completo de formação, mentoria e
+                        consultoria de implementação focado em vendas na Amazon Europa.
                     </p>
-                    
+
                     <p>
-                        A maioria dos vendedores falha porque opera sem estrutura. Produtos cadastrados de forma aleatória, vendas inconsistentes, margem apertada, dependência total de anúncios e capital preso em estoque parado. É um ciclo frustrante que não leva a lugar nenhum.
+                        A maioria dos vendedores falha porque opera sem estrutura. Produtos cadastrados de forma
+                        aleatória, vendas inconsistentes, margem apertada, dependência total de anúncios e capital preso
+                        em estoque parado. É um ciclo frustrante que não leva a lugar nenhum.
                     </p>
-                    
+
                     <p>
-                        Aqui você não aprende o que é possível fazer. <strong>Você aprende o que fazer, quando fazer e como escalar</strong> — com base em estratégias aplicadas diariamente em operações de 7 dígitos dentro da Amazon Europa.
+                        Aqui você não aprende o que é possível fazer. <strong>Você aprende o que fazer, quando fazer e
+                            como escalar</strong> — com base em estratégias aplicadas diariamente em operações de 7
+                        dígitos dentro da Amazon Europa.
                     </p>
                 </div>
             </div>
 
             <div class="story-highlight">
-                O Amazon Sem Segredos opera em 4 pilares: estrutura correta desde o início, decisões orientadas por dados reais, processos de execução claros e replicáveis, e escala sustentável sem perder margem. A Amazon não premia tentativa. Premia quem opera com método.
+                O Amazon Sem Segredos opera em 4 pilares: estrutura correta desde o início, decisões orientadas por
+                dados reais, processos de execução claros e replicáveis, e escala sustentável sem perder margem. A
+                Amazon não premia tentativa. Premia quem opera com método.
             </div>
         </div>
     </section>
@@ -993,7 +1098,9 @@
                 </div>
                 <div class="stars">★★★★★</div>
                 <p class="testimonial-text">
-                    "Antes do Amazon Sem Segredos, eu vendia de forma desorganizada. Não tinha clareza de margem, estoque nem do que realmente fazia a operação crescer. Depois da aplicação do método, estruturamos a operação do zero. Hoje tenho previsibilidade e controle total sobre o negócio."
+                    "Antes do Amazon Sem Segredos, eu vendia de forma desorganizada. Não tinha clareza de margem,
+                    estoque nem do que realmente fazia a operação crescer. Depois da aplicação do método, estruturamos a
+                    operação do zero. Hoje tenho previsibilidade e controle total sobre o negócio."
                 </p>
                 <div class="testimonial-result">
                     ✓ Vendas mensais multiplicadas por 5<br>Operação totalmente estruturada
@@ -1010,7 +1117,9 @@
                 </div>
                 <div class="stars">★★★★★</div>
                 <p class="testimonial-text">
-                    "Eu dependia totalmente de publicidade e mesmo assim o lucro não aparecia. O método trouxe clareza sobre produto, preço, estoque e decisão baseada em dados. Em pouco tempo, deixei de apagar incêndio e passei a planejar crescimento de forma estratégica."
+                    "Eu dependia totalmente de publicidade e mesmo assim o lucro não aparecia. O método trouxe clareza
+                    sobre produto, preço, estoque e decisão baseada em dados. Em pouco tempo, deixei de apagar incêndio
+                    e passei a planejar crescimento de forma estratégica."
                 </p>
                 <div class="testimonial-result">
                     ✓ Margem mais que duplicada<br>Tráfego orgânico cresceu significativamente
@@ -1027,7 +1136,9 @@
                 </div>
                 <div class="stars">★★★★★</div>
                 <p class="testimonial-text">
-                    "O Amazon Sem Segredos mudou completamente minha visão sobre vendas na plataforma. A mentoria me ajudou a corrigir erros que eu estava cometendo há anos e acelerar decisões que levariam muito mais tempo no improviso. Resultado: operação escalável e lucrativa."
+                    "O Amazon Sem Segredos mudou completamente minha visão sobre vendas na plataforma. A mentoria me
+                    ajudou a corrigir erros que eu estava cometendo há anos e acelerar decisões que levariam muito mais
+                    tempo no improviso. Resultado: operação escalável e lucrativa."
                 </p>
                 <div class="testimonial-result">
                     ✓ Faturamento mais que quadruplicado<br>Retorno consistente sobre investimento
@@ -1094,7 +1205,8 @@
                         </li>
                         <li>
                             <span class="item-icon">📈</span>
-                            <span class="item-text">Decisões orientadas por métricas reais e dashboards otimizados</span>
+                            <span class="item-text">Decisões orientadas por métricas reais e dashboards
+                                otimizados</span>
                         </li>
                         <li>
                             <span class="item-icon">🔍</span>
@@ -1130,7 +1242,8 @@
                 Encontre o <span class="highlight">Nível de Acesso</span><br>Ideal Para o Seu Negócio
             </h2>
             <p>
-                Do iniciante ao empresário que fatura alto — existe um caminho estruturado para você escalar de forma previsível.
+                Do iniciante ao empresário que fatura alto — existe um caminho estruturado para você escalar de forma
+                previsível.
             </p>
         </div>
 
@@ -1155,7 +1268,8 @@
                 <a href="#contato" class="product-cta">Começar Agora</a>
 
                 <div class="product-for">
-                    <strong>Para quem:</strong> Empreendedores que querem uma base sólida antes de investir em acompanhamento
+                    <strong>Para quem:</strong> Empreendedores que querem uma base sólida antes de investir em
+                    acompanhamento
                 </div>
             </div>
 
@@ -1204,7 +1318,8 @@
                 <a href="#contato" class="product-cta">Candidatar-se Agora</a>
 
                 <div class="product-for">
-                    <strong>Para quem:</strong> Iniciantes sérios que querem acelerar resultados com suporte direto e acompanhamento constante
+                    <strong>Para quem:</strong> Iniciantes sérios que querem acelerar resultados com suporte direto e
+                    acompanhamento constante
                 </div>
             </div>
 
@@ -1229,7 +1344,8 @@
                 <a href="#contato" class="product-cta">Agendar Diagnóstico</a>
 
                 <div class="product-for">
-                    <strong>Para quem:</strong> Empresários estabelecidos que querem delegar a implementação completa para focar no estratégico
+                    <strong>Para quem:</strong> Empresários estabelecidos que querem delegar a implementação completa
+                    para focar no estratégico
                 </div>
             </div>
         </div>
@@ -1246,7 +1362,8 @@
 
             <div class="mentor-content">
                 <div class="mentor-image">
-                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=500&h=650&fit=crop" alt="Levi Guimarães">
+                    <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=500&h=650&fit=crop"
+                        alt="Levi Guimarães">
                     <div class="mentor-badge">
                         <span class="stat">500+</span>
                         <span class="label">Empresários Formados</span>
@@ -1258,13 +1375,17 @@
                     <p>
                         <strong>Empresário e especialista em vendas na Amazon Europa.</strong>
                     </p>
-                    
+
                     <p>
-                        Desde 2020, Levi construiu uma operação de sete dígitos dentro da plataforma Amazon e transformou essa experiência prática em um método estruturado, replicável e orientado a resultado.
+                        Desde 2020, Levi construiu uma operação de sete dígitos dentro da plataforma Amazon e
+                        transformou essa experiência prática em um método estruturado, replicável e orientado a
+                        resultado.
                     </p>
-                    
+
                     <p>
-                        Já orientou mais de 500 empresários, em mais de 10 países, a transformar a Amazon em um canal real e previsível de faturamento — com base em estratégia clara, decisões orientadas por dados e processos de execução profissionais.
+                        Já orientou mais de 500 empresários, em mais de 10 países, a transformar a Amazon em um canal
+                        real e previsível de faturamento — com base em estratégia clara, decisões orientadas por dados e
+                        processos de execução profissionais.
                     </p>
 
                     <div class="credentials">
@@ -1305,7 +1426,9 @@
                 </div>
                 <div class="faq-answer">
                     <div class="faq-answer-content">
-                        Não. O curso "Venda Todo Dia na Amazon" te ensina desde a escolha de produtos até o cadastro estratégico. Se você já vende mas sem consistência, os níveis mais avançados (Mentoria e Consultoria) otimizam sua operação atual.
+                        Não. O curso "Venda Todo Dia na Amazon" te ensina desde a escolha de produtos até o cadastro
+                        estratégico. Se você já vende mas sem consistência, os níveis mais avançados (Mentoria e
+                        Consultoria) otimizam sua operação atual.
                     </div>
                 </div>
             </div>
@@ -1316,7 +1439,10 @@
                 </div>
                 <div class="faq-answer">
                     <div class="faq-answer-content">
-                        <strong>Mentoria em Grupo:</strong> Você executa com acompanhamento estruturado durante 6 meses (aulas quinzenais ao vivo + suporte semanal + grupo privado). <strong>Consultoria Done-For-You:</strong> O time do Levi implementa toda a operação para você e entrega a loja pronta para vender em 6 meses.
+                        <strong>Mentoria em Grupo:</strong> Você executa com acompanhamento estruturado durante 6 meses
+                        (aulas quinzenais ao vivo + suporte semanal + grupo privado). <strong>Consultoria
+                            Done-For-You:</strong> O time do Levi implementa toda a operação para você e entrega a loja
+                        pronta para vender em 6 meses.
                     </div>
                 </div>
             </div>
@@ -1327,7 +1453,10 @@
                 </div>
                 <div class="faq-answer">
                     <div class="faq-answer-content">
-                        A maioria falha por falta de método e estrutura clara. Você provavelmente estava tentando sozinho, sem clareza sobre o que fazer em cada etapa. Aqui você tem processos comprovados, decisões baseadas em dados reais de operações ativas e suporte contínuo de quem já construiu resultados consistentes.
+                        A maioria falha por falta de método e estrutura clara. Você provavelmente estava tentando
+                        sozinho, sem clareza sobre o que fazer em cada etapa. Aqui você tem processos comprovados,
+                        decisões baseadas em dados reais de operações ativas e suporte contínuo de quem já construiu
+                        resultados consistentes.
                     </div>
                 </div>
             </div>
@@ -1338,7 +1467,9 @@
                 </div>
                 <div class="faq-answer">
                     <div class="faq-answer-content">
-                        Na Mentoria em Grupo, a meta é alcançar €10.000 em vendas mensais nos primeiros 6 meses do programa. Alunos dedicados que aplicam o método de forma consistente começam a ver vendas recorrentes entre 30-90 dias após a implementação inicial.
+                        Na Mentoria em Grupo, a meta é alcançar €10.000 em vendas mensais nos primeiros 6 meses do
+                        programa. Alunos dedicados que aplicam o método de forma consistente começam a ver vendas
+                        recorrentes entre 30-90 dias após a implementação inicial.
                     </div>
                 </div>
             </div>
@@ -1349,7 +1480,10 @@
                 </div>
                 <div class="faq-answer">
                     <div class="faq-answer-content">
-                        São eventos intensivos de 1 dia completo onde o Levi condensa todo o conteúdo do curso em formato presencial. Além do aprendizado acelerado, você faz networking qualificado com outros vendedores ativos e tem acesso direto ao mentor para esclarecer dúvidas específicas do seu negócio. Próximas datas confirmadas: Porto (Fevereiro) e Lisboa (Março).
+                        São eventos intensivos de 1 dia completo onde o Levi condensa todo o conteúdo do curso em
+                        formato presencial. Além do aprendizado acelerado, você faz networking qualificado com outros
+                        vendedores ativos e tem acesso direto ao mentor para esclarecer dúvidas específicas do seu
+                        negócio. Próximas datas confirmadas: Porto (Fevereiro) e Lisboa (Março).
                     </div>
                 </div>
             </div>
@@ -1361,7 +1495,8 @@
         <div class="container">
             <h2>Pronto Para Transformar a Amazon em um Canal Real de Vendas?</h2>
             <p>
-                Descubra qual nível de acesso faz sentido para o seu momento e comece a construir uma operação previsível hoje mesmo.
+                Descubra qual nível de acesso faz sentido para o seu momento e comece a construir uma operação
+                previsível hoje mesmo.
             </p>
             <a href="https://wa.me/351YOUR_NUMBER" class="cta-button" target="_blank">
                 Entrar em Contacto
@@ -1389,11 +1524,11 @@
             question.addEventListener('click', () => {
                 const faqItem = question.parentElement;
                 const isActive = faqItem.classList.contains('active');
-                
+
                 document.querySelectorAll('.faq-item').forEach(item => {
                     item.classList.remove('active');
                 });
-                
+
                 if (!isActive) {
                     faqItem.classList.add('active');
                 }
@@ -1415,4 +1550,5 @@
         });
     </script>
 </body>
+
 </html>
